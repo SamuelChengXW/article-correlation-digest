@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-03",
+    "tracked_count": 32,
+    "findings_count": 2
+  },
+  {
     "date": "2026-12-02",
     "tracked_count": 32,
     "findings_count": 3
