@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "run_ids": [
+    47443097298
+  ],
+  "generated_at_utc": "2026-12-04T23:18:58.038179Z",
+  "tracked_count": 32,
+  "findings_count": 2,
+  "articles": [
+    {
+      "title": "AMD 1Q26: How Far Can It Go",
+      "fsmone_url": "https://www.fsmone.com.my/article/369600/amd-1q26-how-far-can-it-go",
+      "claim_summary": "AMD maintains a BUY rating with a US$564 price target, supported by accelerating AI infrastructure demand, validated MI450/Helios hyperscaler deployments, and rising server CPU TAM, despite near-term risks from pricing pressure, capex cyclicality, and competition with Nvidia. 1Q26 results showed revenue of US$10.3bn, 53% gross margin, US$1.5bn operating income, US$1.4bn net income, and US$0.84 diluted EPS.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Nvidia is oversold, AMD is overbought: Paul Meeks - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdmtaSF9BSjkwOGpKa09qLWFZbW1sc2hZZEpJQjRudWhrMnp5Ml9FTU1vVnI3RklMcFpyM3lEUjFMcmhlM1RXdEt5Y25FNkxyUXNWdG5iWkVmTXNMZjNJX2VPYUtxNXFYSmRlcHBWUERDYXN4eWVpTkZ2cFBTQkFFc3V2LTlBLWtUd2ZFeGl3SHhmQnRh?oc=5",
+          "published": "2026-12-04T05:14:00+00:00",
+          "reason": "Technology investor Paul Meeks explicitly asserts that AMD is 'overbought', directly undercutting the claim's BUY rating and US$564 price target."
+        }
+      ]
+    },
+    {
+      "title": "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+      "fsmone_url": "https://www.fsmone.com.my/article/396640",
+      "claim_summary": "China A-share Information Technology represents an attractive tactical investment opportunity for the near term. Specifically, the GF CSI All Share Information Technology Index ETF is highlighted as a featured vehicle to capitalize on expected outperformance in this sector as of October 2026.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "China techs look great, but broader market has a long way to go: Russell Investments - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaExHMkVuak5JZS1PVUxiMldUdngwbU13WkVjYjU5dkNfelpGN3FfdUNhRVpHWnJ1b3VUdU82dU43RlFjNVAwb2tIWWhBTkN6aUdQc2xyY1dDenk5VGwtOGN0ZUt4NW4xdm0yYXY3eEEyM2otNWpMazVtbUNpR2gzRHlHOTV4bzdQbFVyS1hVel9Qdw?oc=5",
+          "published": "2026-12-04T03:32:30+00:00",
+          "reason": "Russell Investments highlights that 'China techs look great' even while the broader market faces challenges, supporting the tactical attractiveness and outperformance potential of China's tech sector."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "PRS Fund Performance Review 2026",
+    "ServiceNow FY2027: The Time Is NOW",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Fund Choice October 2026: United Great Dragon Fund",
+    "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+    "Semiconductors: Keep calm, it's another week in chips",
+    "Q&A Series: United Great Dragon Fund",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
