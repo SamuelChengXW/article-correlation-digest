@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-06",
+  "run_ids": [
+    47580019897
+  ],
+  "generated_at_utc": "2026-12-05T23:07:04.729798Z",
+  "tracked_count": 32,
+  "findings_count": 2,
+  "articles": [
+    {
+      "title": "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+      "fsmone_url": "https://www.fsmone.com.my/article/377641/etf-choice-july-2026-china-southern-csi-new-energy-etf-sse-516160",
+      "claim_summary": "China's renewable/new energy sector is expected to perform well in 2026, making the China Southern CSI New Energy ETF an attractive pick.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "China has the world\u2019s highest carbon emissions. It\u2019s also the world's biggest exporter of green technology \u2014 by miles - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQkFvV0VuZEEzeUtlX3YwREpqSllWeDlYdG56dTMxT28zX05mY0J5LVRFNXo1VHZrZFlZeVhLSUpXYU1KVHZDRThNMEVCekpoWmUxWjc3UzZnTmJWR0MzT3RYWnI3WjBTUTVHY3VoYnFhSDJZVFMtUWxSTFA0Z21CQ3JMOFfSAYoBQVVfeXFMTy1jWXBRMGhoVHFsa0NlZTFpQXpETGp2X0VMdXVjSjd2aGpUb3U3MWVINTgzQlBmZWNKdi0tQUUxQ0l6WmplVnRPcFZYV0ZSTDgzbjZuVzF2OTVDSzdLLWJOVFNlb3BNR0Q2Vmpad0p1Rm5kTTNfdjl6aWdjYjJnY3lHVFJnTFk5dkdR?oc=5",
+          "published": "2026-12-05T06:00:01+00:00",
+          "reason": "The article states that China is 'the world's biggest exporter of green technology \u2014 by miles,' supporting the claim regarding the strength and prominent positioning of China's renewable and new energy sector."
+        }
+      ]
+    },
+    {
+      "title": "AMD 1Q26: How Far Can It Go",
+      "fsmone_url": "https://www.fsmone.com.my/article/369600/amd-1q26-how-far-can-it-go",
+      "claim_summary": "AMD maintains a BUY rating with a US$564 price target, supported by accelerating AI infrastructure demand, validated MI450/Helios hyperscaler deployments, and rising server CPU TAM, despite near-term risks from pricing pressure, capex cyclicality, and competition with Nvidia. 1Q26 results showed revenue of US$10.3bn, 53% gross margin, US$1.5bn operating income, US$1.4bn net income, and US$0.84 diluted EPS.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "theedge",
+          "title": "Hon Hai reports 49% increase in revenue on sustained AI demand - The Edge Singapore",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTU5hUXRQcV9UQ28zYmRKY2Q1ZDFONkE0SzlYTkRiV09od2VzakI1bGFMdnI3aVh6Y3k0TzBWVjlqUkxsSUpZaC01Y1VpeW9JMFBNNmFyeVVraTg4cERtUFNyNXZBM0FaUC11Wm1zaHpCYVNabGNlQ2ZRZ2p0cUFuY2dsbmR5X1VRZkRsMnhZX1U1YmNJQ2FqRGVPY2Nia0ZiSnUzb1Q2QkN2SkE?oc=5",
+          "published": "2026-12-05T09:59:05+00:00",
+          "reason": "The report indicates that Hon Hai achieved a '49% increase in revenue on sustained AI demand,' reinforcing the claim's premise of accelerating AI infrastructure demand."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+    "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+    "Semiconductors: Keep calm, it's another week in chips",
+    "Q&A Series: United Great Dragon Fund",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "PRS Fund Performance Review 2026",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "ServiceNow FY2027: The Time Is NOW",
+    "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "Fund Choice October 2026: United Great Dragon Fund",
+    "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
