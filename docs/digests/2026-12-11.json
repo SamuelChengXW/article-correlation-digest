@@ -1,44 +1,138 @@
 {
   "date": "2026-12-11",
   "run_ids": [
-    48723168497
+    48723168497,
+    48725175359
   ],
-  "generated_at_utc": "2026-12-11T05:46:37.870960Z",
+  "generated_at_utc": "2026-12-11T06:02:42.420994Z",
   "tracked_count": 32,
-  "findings_count": 0,
-  "articles": [],
+  "findings_count": 7,
+  "articles": [
+    {
+      "title": "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+      "fsmone_url": "https://www.fsmone.com.my/article/374920/bank-of-japan-hikes-as-expected-what-comes-after-1-0",
+      "claim_summary": "BOJ raised its policy rate to 1.0%, reflecting growing confidence in Japan's economic normalisation, with further gradual hikes likely.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Constructive on Japan despite AI sell-off, expect BoJ to hike gradually: Nomura - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/11/constructive-on-japan-despite-ai-selloff-expect-boj-to-hike-gradually.html",
+          "published": "2026-12-11T05:29:37+00:00",
+          "reason": "Nomura International Wealth Management's Julia Wang states she expects the Bank of Japan to hike gradually, noting that the risk of overtightening is low and recommending a gradual rate hike trajectory given Japan's large manufacturing base."
+        }
+      ]
+    },
+    {
+      "title": "AMD 1Q26: How Far Can It Go",
+      "fsmone_url": "https://www.fsmone.com.my/article/369600/amd-1q26-how-far-can-it-go",
+      "claim_summary": "AMD maintains a BUY rating with a US$564 price target, supported by accelerating AI infrastructure demand, validated MI450/Helios hyperscaler deployments, and rising server CPU TAM, despite near-term risks from pricing pressure, capex cyclicality, and competition with Nvidia. 1Q26 results showed revenue of US$10.3bn, 53% gross margin, US$1.5bn operating income, US$1.4bn net income, and US$0.84 diluted EPS.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "TSMC\u2019s November sales jump as AI chip demand stays strong - CNBC",
+          "link": "https://www.cnbc.com/2026/12/10/tsmcs-trade-surge-november.html",
+          "published": "2026-12-10T05:56:13+00:00",
+          "reason": "TSMC reported November revenue up 63.5% year on year to NT$561.91 billion ($17 billion) amid sustained global AI chip demand, while Taiwan's exports surged 44.8% to $92.73 billion on AI, HPC, and cloud shipments; AMD executives also attended the groundbreaking of TSMC's fifth advanced Phoenix fab."
+        }
+      ]
+    },
+    {
+      "title": "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+      "fsmone_url": "https://www.fsmone.com.my/article/379741",
+      "claim_summary": "Bond funds staged a broad rebound in 2Q26 as pressures from an earlier energy shock subsided, though persistent interest rate risks make short-to-medium duration bonds and investment-grade credit the optimal allocation strategy.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Trump wants the world\u2019s lowest interest rates. Here\u2019s how Switzerland is staying at zero - CNBC",
+          "link": "https://www.cnbc.com/2026/12/10/switzerland-snb-interest-rates-zero-fed-trump.html",
+          "published": "2026-12-10T11:48:45+00:00",
+          "reason": "Reports that the Federal Reserve announced its second rate hike of 2026 on Wednesday amid a 'broad global tightening cycle,' keeping the U.S. 10-year Treasury yield above 4.9% even as the Swiss National Bank held at 0%, underscoring persistent interest rate risks."
+        }
+      ]
+    },
+    {
+      "title": "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+      "fsmone_url": "https://www.fsmone.com.my/article/388180",
+      "claim_summary": "NEUTRAL view on Malaysia's oil & gas sector (KLENG Index) despite Brent crude spiking above USD115/barrel in April 2026 on the US-Iran conflict before retreating to ~USD84.4 (as of 14 Aug 2026): higher prices are not triggering a broad CAPEX upcycle, as PETRONAS's FY2026 CAPEX (~RM50bn, set pre-conflict) remains selective with no post-conflict upward revision, and Malaysia's crude output continues its structural decline (-25% since 2018, -9.4% YoY in 1Q26). Refining margins are supportive but cyclical, benefiting Petron and Hengyuan. The report favours selective stock picks -- DIALOG (recurring infrastructure income, financial resilience) and Dayang (maintenance visibility, net cash, attractive valuation) -- over broad index exposure.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation - CNBC",
+          "link": "https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html",
+          "published": "2026-12-11T04:22:00+00:00",
+          "reason": "Brent crude futures declined 2.06% to $88.32 per barrel and WTI fell 2.27% to $80.05 per barrel as a U.S. House resolution to halt unauthorized military action against Iran and Gadi Eisenkot replacing Benjamin Netanyahu raised hopes of Iran war de-escalation, easing supply concerns."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Oil falls after U.S. House vote to curb Iran war, Netanyahu ouster - CNBC",
+          "link": "https://www.cnbc.com/2026/12/11/oil-wti-brent-hormuz-iran-israel.html",
+          "published": "2026-12-11T03:40:00+00:00",
+          "reason": "Brent crude fell 1.29% to $89.02 per barrel and WTI dropped 1.44% to $80.73, putting both on track for nearly 3% weekly declines as Iran war risk premiums eroded alongside hawkish Fed rates, dollar strength, and 2027 global demand concerns."
+        }
+      ]
+    },
+    {
+      "title": "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+      "fsmone_url": "https://www.fsmone.com.my/article/396640",
+      "claim_summary": "China A-share Information Technology represents an attractive tactical investment opportunity for the near term. Specifically, the GF CSI All Share Information Technology Index ETF is highlighted as a featured vehicle to capitalize on expected outperformance in this sector as of October 2026.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap - CNBC",
+          "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
+          "published": "2026-12-10T07:24:51+00:00",
+          "reason": "Reports that no Chinese AI model ranks in the top 10 on Artificial Analysis (MiniMax-M4 is 11th and Kimi K3.1 Pro 12th), Rhodium Group warns Chinese AI labs' advantages are eroding as GPT-6 beats them on cost per task, and new U.S. rules on Nvidia's China chip sales further restrict advanced semiconductor access."
+        }
+      ]
+    },
+    {
+      "title": "Semiconductors: Keep calm, it's another week in chips",
+      "fsmone_url": "https://www.fsmone.com.my/article/400620",
+      "claim_summary": "Despite a 9.6% weekly decline in US semiconductor stocks driven by surging bond yields and market skepticism over AI funding, underlying chip demand data remains strong, justifying an Attractive (3.5 stars) investment outlook on the sector.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more - CNBC",
+          "link": "https://www.cnbc.com/2026/12/10/big-thursday-analyst-calls-like-anthropic-nvidia.html",
+          "published": "2026-12-10T13:09:42+00:00",
+          "reason": "Citi reiterated Broadcom as a Buy and named it a top 2027 pick after Broadcom raised its FY27 AI semiconductor outlook from $115 billion to $125 billion (up ~115% YoY) driven by networking and affirmed FY28 momentum, reinforcing strong underlying chip demand."
+        }
+      ]
+    }
+  ],
   "no_coverage_titles": [
-    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
-    "Q&A Series: Manulife Global Healthcare Fund",
-    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
-    "PRS Fund Performance Review 2026",
-    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
-    "ServiceNow FY2027: The Time Is NOW",
-    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
-    "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
-    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
-    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
-    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
-    "AMD 1Q26: How Far Can It Go",
-    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
-    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
-    "Malaysia Sector Outlook: Construction - Year of Execution",
     "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
-    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
-    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
     "Fund Choice July 2026: Principal China New Energy Innovation Fund",
-    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
-    "ServiceNow: Up 43%, is NOW still a BUY?",
-    "Fund Choice September 2026: Manulife Global Healthcare Fund",
-    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
     "Fund Choice October 2026: United Great Dragon Fund",
-    "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
     "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
-    "Semiconductors: Keep calm, it's another week in chips",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+    "PRS Fund Performance Review 2026",
+    "Q&A Series: Manulife Global Healthcare Fund",
     "Q&A Series: United Great Dragon Fund",
     "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
-    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "ServiceNow FY2027: The Time Is NOW",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
     "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
     "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
   ]
 }
