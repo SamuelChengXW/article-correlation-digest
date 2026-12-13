@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-13",
+  "run_ids": [
+    49051997881
+  ],
+  "generated_at_utc": "2026-12-13T01:36:57.123568Z",
+  "tracked_count": 32,
+  "findings_count": 1,
+  "articles": [
+    {
+      "title": "ServiceNow: Up 43%, is NOW still a BUY?",
+      "fsmone_url": "https://www.fsmone.com.my/article/392820",
+      "claim_summary": "ServiceNow (NOW) maintains a reiterated BUY rating with an upgraded price target of USD 161 following a 43% rally, supported by its ability to monetize AI capabilities within enterprise software. The core thesis projects further valuation re-rating contingent on concrete financial evidence emerging by 3Q26.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "The sell-off in these stocks may have gone too far after market\u2019s steep pullback - CNBC",
+          "link": "https://www.cnbc.com/2026/12/12/the-sell-off-in-these-stocks-may-have-gone-too-far.html",
+          "published": "2026-12-12T13:33:42+00:00",
+          "reason": "ServiceNow shares dropped 10.6% on the week\u2014including more than 5% on Friday\u2014and closed at a new low for the year below early April lows amid AI financing concerns and a Fed rate hike, leaving its 14-day RSI below 30. While CNBC notes the selloff may be technically oversold, hitting a fresh yearly low undercuts the claim's thesis of further valuation re-rating following its prior 43% rally."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "ServiceNow FY2027: The Time Is NOW",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+    "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+    "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+    "Q&A Series: United Great Dragon Fund",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "PRS Fund Performance Review 2026",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "AMD 1Q26: How Far Can It Go",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Fund Choice October 2026: United Great Dragon Fund",
+    "Semiconductors: Keep calm, it's another week in chips",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
