@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-16",
+  "run_ids": [
+    49670609701
+  ],
+  "generated_at_utc": "2026-12-15T23:08:41.153509Z",
+  "tracked_count": 32,
+  "findings_count": 5,
+  "articles": [
+    {
+      "title": "Malaysia Sector Outlook: Construction - Year of Execution",
+      "fsmone_url": "https://www.fsmone.com.my/article/359541/malaysia-sector-outlook:-construction-year-of-execution",
+      "claim_summary": "2026 is the Malaysian construction sector's \"Execution Year\": record 2025 contract awards (RM202.5 billion) are expected to translate into peak earnings delivery for major contractors. Budget 2026 development expenditure eases to RM81 billion (from RM86 billion in 2025), but the 13th Malaysia Plan maintains a RM430 billion total allocation through 2030, sustaining infrastructure commitment. Data centres remain the key structural growth driver alongside transport, industrial parks and renewable energy projects; margin risks from steel/cement/labour inflation are seen as manageable given strong order books.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "theedge",
+          "title": "Who will absorb Malaysia\u2019s 23.5GW of data centre overcapacity? - The Edge Singapore",
+          "link": "https://www.theedgesingapore.com/capital/brokers-calls/who-will-absorb-malaysias-235gw-data-centre-overcapacity",
+          "published": "2026-12-15T06:42:17+00:00",
+          "reason": "The Edge Singapore headline cites \"Malaysia\u2019s 23.5GW of data centre overcapacity,\" directly complicating the construction outlook\u2019s thesis that data centres remain a key structural growth driver (full article text unavailable)."
+        }
+      ]
+    },
+    {
+      "title": "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+      "fsmone_url": "https://www.fsmone.com.my/article/388180",
+      "claim_summary": "NEUTRAL view on Malaysia's oil & gas sector (KLENG Index) despite Brent crude spiking above USD115/barrel in April 2026 on the US-Iran conflict before retreating to ~USD84.4 (as of 14 Aug 2026): higher prices are not triggering a broad CAPEX upcycle, as PETRONAS's FY2026 CAPEX (~RM50bn, set pre-conflict) remains selective with no post-conflict upward revision, and Malaysia's crude output continues its structural decline (-25% since 2018, -9.4% YoY in 1Q26). Refining margins are supportive but cyclical, benefiting Petron and Hengyuan. The report favours selective stock picks -- DIALOG (recurring infrastructure income, financial resilience) and Dayang (maintenance visibility, net cash, attractive valuation) -- over broad index exposure.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Oil prices fall on surplus concerns, even as Saudi Arabia cuts output - CNBC",
+          "link": "https://www.cnbc.com/2026/12/15/oil-price-today-wti-brent-hormuz.html",
+          "published": "2026-12-15T03:03:00+00:00",
+          "reason": "Brent crude fell 1.9% to $83.17/bbl on expectations of a 2027 global crude supply surplus despite Saudi Arabia cutting output by over 10%, reinforcing the neutral view against a broad upstream CAPEX upcycle. PVM Oil Associates also noted the surplus chiefly impacts crude while refined products \"will remain comparatively scarce,\" backing supportive refining margins."
+        }
+      ]
+    },
+    {
+      "title": "Fund Choice October 2026: United Great Dragon Fund",
+      "fsmone_url": "https://www.fsmone.com.my/article/396642",
+      "claim_summary": "China A-share Information Technology represents a compelling tactical investment opportunity over the coming months. In light of this sector outlook, the United Great Dragon Fund is highlighted as a recommended vehicle for capitalizing on Chinese technology equities.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further - CNBC",
+          "link": "https://www.cnbc.com/2026/12/15/trump-xi-g20-miami-us-china-trade-truce.html",
+          "published": "2026-12-15T05:34:32+00:00",
+          "reason": "Highlights escalating U.S.-China tech friction ahead of the G20 meeting, citing Section 301 tariffs, the Megaspeed blacklist, a reported Nvidia chip ban to Southeast Asia, and efforts seeking stricter curbs on tech exports to China, posing a headwind for Chinese technology equities."
+        },
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters - CNBC",
+          "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+          "published": "2026-12-15T05:26:24+00:00",
+          "reason": "Reports that Nvidia suspended China shipments of four export-compliant AI chips (including L20, RTX Pro 5000, and RTX Pro 6000D) and cancelled RTX Pro 5500 shipments amid a \"severe shortage of more advanced AI hardware due to U.S. export controls,\" creating supply-chain headwinds for Chinese tech firms."
+        }
+      ]
+    },
+    {
+      "title": "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+      "fsmone_url": "https://www.fsmone.com.my/article/396640",
+      "claim_summary": "China A-share Information Technology represents an attractive tactical investment opportunity for the near term. Specifically, the GF CSI All Share Information Technology Index ETF is highlighted as a featured vehicle to capitalize on expected outperformance in this sector as of October 2026.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters - CNBC",
+          "link": "https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html",
+          "published": "2026-12-15T05:26:24+00:00",
+          "reason": "Reports that Nvidia suspended China shipments of four export-compliant AI chips (including L20, RTX Pro 5000, and RTX Pro 6000D) and cancelled RTX Pro 5500 shipments amid a \"severe shortage of more advanced AI hardware due to U.S. export controls,\" creating supply-chain headwinds for Chinese IT equities."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "PRS Fund Performance Review 2026",
+    "ServiceNow FY2027: The Time Is NOW",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "AMD 1Q26: How Far Can It Go",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+    "Semiconductors: Keep calm, it's another week in chips",
+    "Q&A Series: United Great Dragon Fund",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
