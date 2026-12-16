@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-17",
+  "run_ids": [
+    49928254867
+  ],
+  "generated_at_utc": "2026-12-16T23:08:25.862808Z",
+  "tracked_count": 32,
+  "findings_count": 4,
+  "articles": [
+    {
+      "title": "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+      "fsmone_url": "https://www.fsmone.com.my/article/374920/bank-of-japan-hikes-as-expected-what-comes-after-1-0",
+      "claim_summary": "BOJ raised its policy rate to 1.0%, reflecting growing confidence in Japan's economic normalisation, with further gradual hikes likely.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Japan wage rises near 4% could stoke BOJ inflation fears: Economist - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/16/japan-wage-gains-near-4-percent-could-stoke-boj-inflation-fears-economist.html",
+          "published": "2026-12-16T01:42:00+00:00",
+          "reason": "Cites BofA Global Research economist Izumi Devalier projecting three more BOJ rate hikes\u2014starting with Friday's\u2014to bring the policy rate to 1.75% after the next two moves. She also expects Japan's spring wage talks to yield base pay gains slightly above the recent 3.5% average, backing the thesis of continued gradual tightening."
+        }
+      ]
+    },
+    {
+      "title": "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+      "fsmone_url": "https://www.fsmone.com.my/article/397060",
+      "claim_summary": "Micron's price target has been raised to USD 1,761 alongside a reiterated BUY rating following record quarterly financial results and elevated guidance. The thesis posits that surging AI-driven demand for High Bandwidth Memory (HBM) and enterprise SSDs, combined with constrained memory supply growth and expanding customer agreements, will sustain earnings expansion and moderate the traditional cyclical downturn.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test - CNBC",
+          "link": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+          "published": "2026-12-16T19:42:05+00:00",
+          "reason": "Reports that Apple announced an $8.5 billion U.S. manufacturing deal with Micron, lifting Micron shares roughly 7.5% on Wednesday and nearly 35% since Nov. 20. Notes that scarce memory supply is pushing tech buyers to lock in access up-front rather than bargain-hunt, fueling debate over whether the industry's boom-bust cycle has shifted."
+        }
+      ]
+    },
+    {
+      "title": "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+      "fsmone_url": "https://www.fsmone.com.my/article/398722",
+      "claim_summary": "Global financials face limited upside heading into 4Q26 due to mature bank margins, moderating loan growth, and high valuations, supporting a maintained 2.0-star Unattractive rating. Outperformance within the sector is expected to be limited to selective opportunities in investment banks, life insurers, and Japanese banks.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Banks\u2019 record losing streak plunges sector into bear market. Two major worries plague the industry - CNBC",
+          "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+          "published": "2026-12-16T17:23:58+00:00",
+          "reason": "Reports that the bank sector has fallen 20% or more from its peak into a bear market, with the SPDR S&P Bank ETF (KBE) dropping 13% over a record 12-session losing streak. Notes that a flattening 2-year/10-year yield curve is hurting bank funding costs and net interest income alongside rising cyber risks, backing the cautious outlook on bank margins and upside."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations - CNBC",
+          "link": "https://www.cnbc.com/2026/12/16/deutsche-bank-2027-cyber-risk-survey.html",
+          "published": "2026-12-16T14:49:21+00:00",
+          "reason": "Cites rising AI-linked cyberattack risks hitting financial institutions\u2014including warnings from JPMorgan Chase, Visa, and Mastercard and a nearly two-week outage at Principal Financial\u2014as a major drag on the sector. Reports that these concerns helped send the SPDR S&P Bank ETF (KBE) down nearly 14% over a record 12-session losing streak, with Bank of America, PNC Financial, and Citizens Financial hitting 52-week lows."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "PRS Fund Performance Review 2026",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "ServiceNow FY2027: The Time Is NOW",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "AMD 1Q26: How Far Can It Go",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Fund Choice October 2026: United Great Dragon Fund",
+    "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+    "Semiconductors: Keep calm, it's another week in chips",
+    "Q&A Series: United Great Dragon Fund",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
