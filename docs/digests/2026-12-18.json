@@ -1,0 +1,125 @@
+{
+  "date": "2026-12-18",
+  "run_ids": [
+    50179773378
+  ],
+  "generated_at_utc": "2026-12-17T23:07:06.239644Z",
+  "tracked_count": 32,
+  "findings_count": 7,
+  "articles": [
+    {
+      "title": "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+      "fsmone_url": "https://www.fsmone.com.my/article/379741",
+      "claim_summary": "Bond funds staged a broad rebound in 2Q26 as pressures from an earlier energy shock subsided, though persistent interest rate risks make short-to-medium duration bonds and investment-grade credit the optimal allocation strategy.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Fed tightening is 'better late than never' with inflation at nearly twice the 2% target, says expert - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/17/fed-tightening-is-better-late-than-never-as-inflation-exceeds-target.html",
+          "published": "2026-12-17T02:16:00+00:00",
+          "reason": "Komal Sri-Kumar calls for a 75-basis-point Fed rate hike rather than 25-basis-point increments, noting inflation is nearly twice the 2% target. He also warns that loosening bank regulations as loan default risks rise is 'asking for trouble,' backing the claim's focus on persistent interest rate risks and investment-grade credit."
+        }
+      ]
+    },
+    {
+      "title": "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+      "fsmone_url": "https://www.fsmone.com.my/article/397060",
+      "claim_summary": "Micron's price target has been raised to USD 1,761 alongside a reiterated BUY rating following record quarterly financial results and elevated guidance. The thesis posits that surging AI-driven demand for High Bandwidth Memory (HBM) and enterprise SSDs, combined with constrained memory supply growth and expanding customer agreements, will sustain earnings expansion and moderate the traditional cyclical downturn.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Micron beats Wall Street estimates on revenue and earnings - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/17/micron-beats-wall-street-estimates-on-revenue-and-earnings.html",
+          "published": "2026-12-17T21:46:40+00:00",
+          "reason": "Reports that 'Micron beats Wall Street estimates on revenue and earnings' in a CNBC Closing Bell: Overtime segment, consistent with the claim's thesis of sustained earnings expansion."
+        }
+      ]
+    },
+    {
+      "title": "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+      "fsmone_url": "https://www.fsmone.com.my/article/398722",
+      "claim_summary": "Global financials face limited upside heading into 4Q26 due to mature bank margins, moderating loan growth, and high valuations, supporting a maintained 2.0-star Unattractive rating. Outperformance within the sector is expected to be limited to selective opportunities in investment banks, life insurers, and Japanese banks.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector - CNBC",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-says-wells-fargo-is-best-bank-to-buy-as-sector-struggles.html",
+          "published": "2026-12-17T12:57:14+00:00",
+          "reason": "While noting US bank ETFs KBE and KRE fell for 12 straight sessions amid a flattening yield curve and tighter capital conditions, JPMorgan upgraded Wells Fargo to Overweight with a $92 target (24% upside) at 8.4x 2028E EPS. JPMorgan argued that 'large bank stocks have been overly penalized' and 'Valuation seems attractive,' undercutting the claim's high-valuation and limited-upside premise for traditional banks."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Japan to see more non-AI earnings growth, banks to recover as BOJ normalizes policy: SocGen - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/17/japans-non-ai-earnings-to-grow-banks-to-recover-as-boj-normalizes.html",
+          "published": "2026-12-17T03:26:00+00:00",
+          "reason": "Societe Generale's Frank Benzimra expects Japanese 'banks to recover as BOJ normalizes policy' toward 2% in 1H 2027, noting Japanese banks have seen robust growth with AI-related sectors accounting for about 8% of new loans. This directly supports the claim's selective positive outlook on Japanese banks."
+        }
+      ]
+    },
+    {
+      "title": "Semiconductors: Keep calm, it's another week in chips",
+      "fsmone_url": "https://www.fsmone.com.my/article/400620",
+      "claim_summary": "Despite a 9.6% weekly decline in US semiconductor stocks driven by surging bond yields and market skepticism over AI funding, underlying chip demand data remains strong, justifying an Attractive (3.5 stars) investment outlook on the sector.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance - CNBC",
+          "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+          "published": "2026-12-17T06:00:01+00:00",
+          "reason": "Lenders are growing wary of funding data-center debt amid Fed rate-hike expectations and ~$3.8 trillion in projected 2026-2028 hyperscaler spending, yet 'Wall Street is not necessarily questioning the growth of artificial intelligence demand' and S&P Global notes financing appetite remains. This aligns with the claim that underlying AI chip demand remains strong despite market skepticism over AI funding."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Only two Mag-7 stocks made JPMorgan\u2019s top picks list. Nvidia wasn't one of them - CNBC",
+          "link": "https://www.cnbc.com/2026/12/17/jpmorgan-2027-stock-picks-nvidia-broadcom.html",
+          "published": "2026-12-17T17:07:17+00:00",
+          "reason": "JPMorgan notes the sharp H2 2026 de-rating\u2014with Nvidia down over 48% from October highs\u2014has created attractive entry points, and touts Broadcom as a 2027 leader with 'demand continuing to exceed supply.' However, Nvidia's omission from JPMorgan's 2027 top picks underscores selective positioning within semiconductors."
+        },
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more - CNBC",
+          "link": "https://www.cnbc.com/2026/12/17/thursdays-top-analyst-calls-on-wall-street-include-spacex-nvidia.html",
+          "published": "2026-12-17T13:28:36+00:00",
+          "reason": "Although Wells Fargo reiterated Nvidia as Overweight at ~9x C2028E P/E, it cut Nvidia's price target to $200 from $250 due to export-control compliance investigations and potential paused shipments, and downgraded Micron Technology to Equal Weight. These target cuts, export-control headwinds, and the Micron downgrade materially complicate the claim's Attractive sector outlook."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "PRS Fund Performance Review 2026",
+    "ServiceNow FY2027: The Time Is NOW",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "AMD 1Q26: How Far Can It Go",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Fund Choice October 2026: United Great Dragon Fund",
+    "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+    "Q&A Series: United Great Dragon Fund",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
