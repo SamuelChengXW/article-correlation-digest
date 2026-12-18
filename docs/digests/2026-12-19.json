@@ -1,0 +1,233 @@
+{
+  "date": "2026-12-19",
+  "run_ids": [
+    50407441425
+  ],
+  "generated_at_utc": "2026-12-18T23:07:05.370709Z",
+  "tracked_count": 32,
+  "findings_count": 19,
+  "articles": [
+    {
+      "title": "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+      "fsmone_url": "https://www.fsmone.com.my/article/374920/bank-of-japan-hikes-as-expected-what-comes-after-1-0",
+      "claim_summary": "BOJ raised its policy rate to 1.0%, reflecting growing confidence in Japan's economic normalisation, with further gradual hikes likely.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Bank of Japan could pause rate hikes in second half of 2027 as inflation cools: Economist - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/18/bank-of-japan-could-pause-rate-hikes-2027-as-inflation-cools.html",
+          "published": "2026-12-18T02:26:00+00:00",
+          "reason": "Goldman Sachs' Tomohiro Ota notes the BOJ is watching whether stronger wage growth and higher services prices push underlying inflation above 2%, expecting consumer-price growth to accelerate over the next six months before a potential hike pause in 2H 2027."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "A Bank of Japan hike is 'hard to argue against' without signs of cooling prices: Strategist - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSDEyQkZFTG9XaUVkV1hJQkpSc1I3eWFpOUZWcDVzSnA2djJSMzNNVkpPSUJYQVpGSVZxSzRZRnpUVWpWaExYVmhZUDFqSTVDSzRyQkZjbWk1NFVKbnBwVGlCVEFPZUNmY18zZWNyQ3lyaVZXaE13YlYxbFo4LVJIazU1bXIyWlRxcmpIek9DdzBkdUNp?oc=5",
+          "published": "2026-12-18T02:19:00+00:00",
+          "reason": "The headline quotes a strategist stating that a Bank of Japan rate hike is 'hard to argue against' without signs of cooling prices, consistent with further gradual tightening."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - CNBC",
+          "link": "https://www.cnbc.com/2026/12/18/dollar-yen-price-today-forex-federal-reserve.html",
+          "published": "2026-12-18T02:11:00+00:00",
+          "reason": "Reports that the BOJ raised its policy rate by 25 basis points to a 31-year high of 1.5% in a 7-2 vote and 'stressed its resolve to continue pushing up borrowing costs,' directly confirming further hikes beyond 1.0%."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5UYUJXT1l2bE9HMk1WbHNIaTA1cHJRUEVvMzJ5TlBfUTd5ckFaUkk2MkFjcDlDY3BVVnZtM0lVYVBKa3VzUFVSZWRjcGhfSDVXRWU3Q0swcU1fNF9uNHZudnJpRHFiTUVVclI5ZUV2eERvTWtjVGFqbk9Ta9IBgAFBVV95cUxPeEVrd3VTUmhscVJpYnkxVHdXYm5HVDlQWF9pMlpwSERJSi1hNFFsOXl0UVBMVDdUNWdpUnh1RTRxaXZTNlpNWnV0SVRWNmxvZnNQQ3RNTV9XS2ppNWJWRXhuTmJ3X0ZLMWQ3MjRJMFFBTkVRM2hPb3owREVXbXZ4Yg?oc=5",
+          "published": "2026-12-17T23:38:20+00:00",
+          "reason": "The headline reports that Japan raised rates to a fresh 31-year high as core inflation surged to its highest level in a year, consistent with ongoing policy normalisation."
+        },
+        {
+          "verdict": "supports",
+          "source": "theedge",
+          "title": "Bank of Japan hikes rate to highest since 1995, signals more coming - The Edge Singapore",
+          "link": "https://www.theedgesingapore.com/news/japan/bank-japan-raises-rates-capping-2026-most-hikes-1989",
+          "published": "2026-12-18T09:16:00+00:00",
+          "reason": "The headline states that the Bank of Japan hiked its rate to the highest level since 1995 and 'signals more coming,' directly supporting the expectation of further gradual hikes."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year - CNBC",
+          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "published": "2026-12-17T23:38:20+00:00",
+          "reason": "Reports that the BOJ hiked its policy rate by 25 bps to 1.5% (7-2 vote) as November core inflation rose to 2.6% and companies continued passing wage increases to selling prices, backing Japan's economic normalisation."
+        },
+        {
+          "verdict": "supports",
+          "source": "theedge",
+          "title": "Bank of Japan hikes rate to highest since 1995, signals more coming - The Edge Singapore",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2xOTzVYSHlxWF9hbWpxZTJ6SDd0Sy12VTNCNDU4TlBkZE1MbmYzTVRleVRlMFloUXA1cGhMMDhLU2V6dWRLVVBzR2t2SXBpSl9WaUdZV0g2eVRsSVQzVnFNLTNKV0JueHZJSDd4WXdLQWg4eVJ0OXFUNFVTZFVXU00takdSLVo2QWRGc3NEX3NsVm5zZEZDS3ZKb0E?oc=5",
+          "published": "2026-12-18T09:16:00+00:00",
+          "reason": "The headline states that the Bank of Japan hiked its rate to the highest level since 1995 and 'signals more coming,' directly supporting the expectation of further gradual hikes."
+        }
+      ]
+    },
+    {
+      "title": "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+      "fsmone_url": "https://www.fsmone.com.my/article/383742",
+      "claim_summary": "The Bank of Japan maintained its policy interest rate in a hawkish hold, projecting core inflation at or above 2% through its entire forecast horizon with upside price risks. Despite an apparent downgrade to near-term inflation caused by temporary government subsidies, the central bank's underlying policy outlook remains unchanged, keeping additional rate hikes through 2026 on the table.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year - CNBC",
+          "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+          "published": "2026-12-17T23:38:20+00:00",
+          "reason": "Reports that the BOJ delivered another 2026 hike of 25 bps to 1.5% in December as core inflation reached 2.6%, while flagging Middle East risks, AI demand, and exchange rates as risks keeping inflation above 2%."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Bank of Japan could pause rate hikes in second half of 2027 as inflation cools: Economist - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/18/bank-of-japan-could-pause-rate-hikes-2027-as-inflation-cools.html",
+          "published": "2026-12-18T02:26:00+00:00",
+          "reason": "Notes the BOJ is watching whether stronger wage growth and services prices push underlying inflation above 2%, with Goldman Sachs expecting CPI growth to accelerate over the next six months before any pause in 2H 2027."
+        },
+        {
+          "verdict": "supports",
+          "source": "theedge",
+          "title": "Bank of Japan hikes rate to highest since 1995, signals more coming - The Edge Singapore",
+          "link": "https://www.theedgesingapore.com/news/japan/bank-japan-raises-rates-capping-2026-most-hikes-1989",
+          "published": "2026-12-18T09:16:00+00:00",
+          "reason": "The Dec 18, 2026 headline states that the Bank of Japan hiked its rate to the highest since 1995 and signaled more coming, confirming another 2026 rate hike."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - CNBC",
+          "link": "https://www.cnbc.com/2026/12/18/dollar-yen-price-today-forex-federal-reserve.html",
+          "published": "2026-12-18T02:11:00+00:00",
+          "reason": "Confirms the BOJ delivered a 25 bps rate hike to 1.5% in December 2026 (7-2 vote) and 'stressed its resolve to continue pushing up borrowing costs.'"
+        },
+        {
+          "verdict": "supports",
+          "source": "theedge",
+          "title": "Bank of Japan hikes rate to highest since 1995, signals more coming - The Edge Singapore",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOQ2xOTzVYSHlxWF9hbWpxZTJ6SDd0Sy12VTNCNDU4TlBkZE1MbmYzTVRleVRlMFloUXA1cGhMMDhLU2V6dWRLVVBzR2t2SXBpSl9WaUdZV0g2eVRsSVQzVnFNLTNKV0JueHZJSDd4WXdLQWg4eVJ0OXFUNFVTZFVXU00takdSLVo2QWRGc3NEX3NsVm5zZEZDS3ZKb0E?oc=5",
+          "published": "2026-12-18T09:16:00+00:00",
+          "reason": "The Dec 18, 2026 headline states that the Bank of Japan hiked its rate to the highest since 1995 and signaled more coming, confirming another 2026 rate hike."
+        }
+      ]
+    },
+    {
+      "title": "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+      "fsmone_url": "https://www.fsmone.com.my/article/379741",
+      "claim_summary": "Bond funds staged a broad rebound in 2Q26 as pressures from an earlier energy shock subsided, though persistent interest rate risks make short-to-medium duration bonds and investment-grade credit the optimal allocation strategy.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Should you buy bonds while interest rates are high? Plus how to do it. - CNBC",
+          "link": "https://www.cnbc.com/select/should-you-buy-bonds-when-interest-rates-are-high/",
+          "published": "2026-12-18T10:33:41+00:00",
+          "reason": "Notes that interest rates are rising after the Fed hiked its target range by 25 bps in December (its second hike of the year) and warns that rate changes affect bond prices if sold before maturity, backing the persistent interest-rate risk thesis."
+        }
+      ]
+    },
+    {
+      "title": "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+      "fsmone_url": "https://www.fsmone.com.my/article/397060",
+      "claim_summary": "Micron's price target has been raised to USD 1,761 alongside a reiterated BUY rating following record quarterly financial results and elevated guidance. The thesis posits that surging AI-driven demand for High Bandwidth Memory (HBM) and enterprise SSDs, combined with constrained memory supply growth and expanding customer agreements, will sustain earnings expansion and moderate the traditional cyclical downturn.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Our top 10 things to watch in the stock market Friday - CNBC",
+          "link": "https://www.cnbc.com/investingclub/2026/12/18/our-top-10-things-to-watch-in-the-stock-market-friday.html",
+          "published": "2026-12-18T14:02:18+00:00",
+          "reason": "While acknowledging 'off the charts' HBM demand (+737% earnings, +366% revenue) and kept buy ratings, it reports Wall Street was 'pretty much unanimous: Micron price targets cut' and analysts differed on how long HBM pricing power can last, complicating the raised target price and sustained-cycle claim."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains - CNBC",
+          "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
+          "published": "2026-12-18T12:00:01+00:00",
+          "reason": "Micron topped expectations and guided YoY revenue to nearly triple next quarter, with CEO Sanjay Mehrotra stating 'we do not see when supply catches up with demand,' though shares sank ~6% on investor skepticism over post-peak memory in 2028."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand - CNBC",
+          "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+          "published": "2026-12-18T01:47:00+00:00",
+          "reason": "Reports Q1 FY27 revenue jumped 366% YoY to $63.61 billion (beating the $62.12 billion consensus) and adjusted EPS surged 737% to $39.93, emphasizing a 'structural supply shortage' in HBM and memory that will take years to balance."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Micron earnings test tech-fueled stock market rally - CNBC",
+          "link": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+          "published": "2026-12-18T11:14:04+00:00",
+          "reason": "Reports Micron beat Q1 revenue estimates ($63.61 billion), guided Q2 revenue to ~$68 billion, and expects supply-demand conditions 'remaining tight in calendar 2027 and 2028,' though shares fell over 7% after-hours on expected slowing in 2027 smartphone and laptop shipments."
+        }
+      ]
+    },
+    {
+      "title": "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+      "fsmone_url": "https://www.fsmone.com.my/article/398722",
+      "claim_summary": "Global financials face limited upside heading into 4Q26 due to mature bank margins, moderating loan growth, and high valuations, supporting a maintained 2.0-star Unattractive rating. Outperformance within the sector is expected to be limited to selective opportunities in investment banks, life insurers, and Japanese banks.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Bank stocks show signs of life after a bruising sell-off. What happened \u2014 and what's next - CNBC",
+          "link": "https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html",
+          "published": "2026-12-18T18:57:20+00:00",
+          "reason": "Although the KBE Bank ETF endured a record 12-day slide (-13.6%, down >20% from its August high) on money-making outlook and cybersecurity concerns, KBE has bounced for three straight days as investors saw the sell-off as overdone and analysts 'used the pullback to get more constructive,' undercutting the high-valuation, Unattractive thesis."
+        }
+      ]
+    },
+    {
+      "title": "Semiconductors: Keep calm, it's another week in chips",
+      "fsmone_url": "https://www.fsmone.com.my/article/400620",
+      "claim_summary": "Despite a 9.6% weekly decline in US semiconductor stocks driven by surging bond yields and market skepticism over AI funding, underlying chip demand data remains strong, justifying an Attractive (3.5 stars) investment outlook on the sector.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "AI credit stress could cause economic growth to slow very sharply in 2027: Economist - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/18/ai-credit-stress-could-cause-growth-to-slow-very-sharply-in-2027.html",
+          "published": "2026-12-18T02:47:00+00:00",
+          "reason": "Nomura's Rob Subbaraman warns that AI credit stress and higher borrowing costs could squeeze businesses and households, 'weaken demand for AI products and hit AI companies' revenues,' naming chip-supplying Asian economies (South Korea, Taiwan, Malaysia, Singapore) as most exposed."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "PRS Fund Performance Review 2026",
+    "ServiceNow FY2027: The Time Is NOW",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "AMD 1Q26: How Far Can It Go",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Fund Choice October 2026: United Great Dragon Fund",
+    "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+    "Q&A Series: United Great Dragon Fund",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
