@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-21",
+  "run_ids": [
+    50692470869
+  ],
+  "generated_at_utc": "2026-12-20T23:06:09.020582Z",
+  "tracked_count": 32,
+  "findings_count": 2,
+  "articles": [
+    {
+      "title": "Fund Choice October 2026: United Great Dragon Fund",
+      "fsmone_url": "https://www.fsmone.com.my/article/396642",
+      "claim_summary": "China A-share Information Technology represents a compelling tactical investment opportunity over the coming months. In light of this sector outlook, the United Great Dragon Fund is highlighted as a recommended vehicle for capitalizing on Chinese technology equities.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House - CNBC",
+          "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "published": "2026-12-20T17:39:54+00:00",
+          "reason": "Reports that the US Senate unanimously passed chip export control bills (combining the AI Overwatch Act, Chip Security Act, and MATCH Act) aimed at choking off China's access to advanced US AI compute, alongside Commerce blacklisting Megaspeed for suspected chip diversion to China, creating a direct headwind for Chinese technology equities."
+        }
+      ]
+    },
+    {
+      "title": "Q&A Series: United Great Dragon Fund",
+      "fsmone_url": "https://www.fsmone.com.my/article/400440",
+      "claim_summary": "The article presents an investment Q&A detailing the portfolio positioning, strategy, and market outlook for the United Great Dragon Fund, emphasizing opportunities in Greater China equities. The core thesis evaluates the fund's exposure to Chinese economic recovery trends and sector-specific growth drivers to generate long-term capital appreciation.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "theedge",
+          "title": "Wall Street\u2019s China stock bets go awry after 20% market rout - The Edge Singapore",
+          "link": "https://www.theedgesingapore.com/news/china/wall-streets-china-stock-bets-go-awry-after-20-market-rout",
+          "published": "2026-12-20T01:51:14+00:00",
+          "reason": "The headline reports that Wall Street's China stock bets went awry after a 20% market rout, undercutting the bullish thesis on Greater China equity opportunities."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "ServiceNow FY2027: The Time Is NOW",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+    "Semiconductors: Keep calm, it's another week in chips",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "PRS Fund Performance Review 2026",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "AMD 1Q26: How Far Can It Go",
+    "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+    "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
