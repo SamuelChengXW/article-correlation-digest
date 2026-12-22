@@ -1,0 +1,155 @@
+{
+  "date": "2026-12-23",
+  "run_ids": [
+    51193793160
+  ],
+  "generated_at_utc": "2026-12-22T23:07:04.129668Z",
+  "tracked_count": 32,
+  "findings_count": 10,
+  "articles": [
+    {
+      "title": "Bank of Japan Hikes as Expected: What Comes After 1.0%?",
+      "fsmone_url": "https://www.fsmone.com.my/article/374920/bank-of-japan-hikes-as-expected-what-comes-after-1-0",
+      "claim_summary": "BOJ raised its policy rate to 1.0%, reflecting growing confidence in Japan's economic normalisation, with further gradual hikes likely.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "theedge",
+          "title": "BOJ\u2019s indicator of inflation trend hits highest in three years - The Edge Singapore",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQjBfTVZaUmR5alRvdzdfUjllNExudXpwUTVmSkU3amZ5SE53dTIxQ0c4TVlPaVBseTlEcXBmcTJZb1BhV3RzSW5ra3pfZmp0WldDZUo1THVUSWh1RURyZlVVWTFWUjVQZ2E2YWpvLXNnZlJsVkl6MldqYTZMRWxMczdubURPVHE2bF9IQkk5TERpdDRfRFljTGQ4OENhcTNl?oc=5",
+          "published": "2026-12-22T06:10:05+00:00",
+          "reason": "Headline reports that the BOJ's indicator of inflation trend hit its highest level in three years, backing sustained inflation momentum consistent with BOJ confidence in normalisation and further gradual rate hikes."
+        },
+        {
+          "verdict": "supports",
+          "source": "theedge",
+          "title": "BOJ\u2019s indicator of inflation trend hits highest in three years - The Edge Singapore",
+          "link": "https://www.theedgesingapore.com/news/japan/bojs-indicator-inflation-trend-hits-highest-three-years",
+          "published": "2026-12-22T06:10:05+00:00",
+          "reason": "Headline reports that the BOJ's indicator of inflation trend hit its highest level in three years, backing sustained inflation momentum consistent with BOJ confidence in normalisation and further gradual rate hikes."
+        }
+      ]
+    },
+    {
+      "title": "Top Performing Fund for July 2026 - AHAM New China Tracker Fund",
+      "fsmone_url": "https://www.fsmone.com.my/article/385941/top-performing-fund-for-july-2026-aham-new-china-tracker-fund",
+      "claim_summary": "AHAM New China Tracker Fund, benchmarked to the S&P New China Sectors Ex A-Shares Index (Chinese consumption and services-oriented \"new economy\" companies, not old-economy/state-owned firms), was the top performing fund for July 2026, reflecting strong performance in China's new-economy consumer and services sector.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "China's record-low bond yields are stoking worries of a Japan-style stagnation - CNBC",
+          "link": "https://www.cnbc.com/2026/12/22/china-bonds-record-low-stagnation-japan.html",
+          "published": "2026-12-22T02:48:00+00:00",
+          "reason": "Reports that China's 10-year government bond yield fell to record lows around 1.5% (with forecasts of 1.2% in 2027) amid 'households unwilling to spend' and a protracted property slump eroding consumer confidence, noting manufacturing strength 'has yet to generate sufficient employment and income growth to revive domestic consumption,' undercutting the consumer and services thesis."
+        }
+      ]
+    },
+    {
+      "title": "Fund Choice October 2026: United Great Dragon Fund",
+      "fsmone_url": "https://www.fsmone.com.my/article/396642",
+      "claim_summary": "China A-share Information Technology represents a compelling tactical investment opportunity over the coming months. In light of this sector outlook, the United Great Dragon Fund is highlighted as a recommended vehicle for capitalizing on Chinese technology equities.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation - CNBC",
+          "link": "https://www.cnbc.com/2026/12/22/chip-export-controls-china.html",
+          "published": "2026-12-22T17:35:12+00:00",
+          "reason": "Op-ed states that the Export Controls Modernization Act of 2026 'could affect China's technology sector in three principal areas: market access, advanced computing, and semiconductor manufacturing capabilities' and warns investors to prepare for greater U.S.-China economic volatility in 2027, posing a material headwind for Chinese technology equities."
+        },
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "AI export curbs hit global chip stocks, spark diplomatic pushback - CNBC",
+          "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+          "published": "2026-12-22T11:13:21+00:00",
+          "reason": "Reports that both the U.S. House and Senate unanimously backed export control proposals\u2014including the MATCH Act\u2014designed to restrict China's access to advanced AI chips and press Japanese and Dutch suppliers to tighten equipment curbs, creating a direct regulatory headwind for Chinese technology equities."
+        },
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+          "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "published": "2026-12-22T07:49:33+00:00",
+          "reason": "Reports that the U.S. House voted 331-0 to approve new semiconductor export restrictions including the MATCH Act, 'intended to slow China's development of artificial intelligence chips' and restrict ASML's sales of less advanced products and services in China, undermining the near-term outlook for Chinese technology equities."
+        }
+      ]
+    },
+    {
+      "title": "ETF Choice October 2026: GF CSI All Share Information Technology Index ETF",
+      "fsmone_url": "https://www.fsmone.com.my/article/396640",
+      "claim_summary": "China A-share Information Technology represents an attractive tactical investment opportunity for the near term. Specifically, the GF CSI All Share Information Technology Index ETF is highlighted as a featured vehicle to capitalize on expected outperformance in this sector as of October 2026.",
+      "findings": [
+        {
+          "verdict": "does_not_support",
+          "source": "cnbc",
+          "title": "AI export curbs hit global chip stocks, spark diplomatic pushback - CNBC",
+          "link": "https://www.cnbc.com/2026/12/22/briefing-room-chip-stocks-export-curbs.html",
+          "published": "2026-12-22T11:13:21+00:00",
+          "reason": "Reports that both the U.S. House and Senate unanimously backed export control proposals\u2014including the MATCH Act\u2014designed to restrict China's access to advanced AI chips and press Japanese and Dutch suppliers to tighten equipment curbs, creating a direct regulatory headwind for China A-share IT equities."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "2027 is likely to be a 'breakout year' for China AI: Analyst - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/22/2027-is-likely-to-be-a-breakout-year-for-china-ai-analyst.html",
+          "published": "2026-12-22T06:57:05+00:00",
+          "reason": "Cites DGA-Albright Stonebridge's Paul Triolo calling 2027 a likely 'breakout year' for China AI and a transition year to a domestic stack for China's AI and chip industry, stating Chinese AI models will ultimately 'keep pace' despite U.S. chip restrictions, supporting the case for Chinese IT equities."
+        },
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Some Chinese tech firms are monetizing AI spending better than U.S. peers: Rayliant CIO - CNBC",
+          "link": "https://www.cnbc.com/video/2026/12/22/china-tech-firms-are-monetizing-ai-better-than-u-s-peers-reliant-global-advisors-cio.html",
+          "published": "2026-12-22T03:21:05+00:00",
+          "reason": "Cites Rayliant CIO Jason Hsu stating that some Chinese tech firms are monetizing AI spending better than U.S. peers and projecting stronger 2027 earnings growth driven by tech companies' growing weight in Chinese stock indexes, supporting the case for Chinese IT equities despite weak 2026 broader corporate earnings."
+        }
+      ]
+    },
+    {
+      "title": "Semiconductors: Keep calm, it's another week in chips",
+      "fsmone_url": "https://www.fsmone.com.my/article/400620",
+      "claim_summary": "Despite a 9.6% weekly decline in US semiconductor stocks driven by surging bond yields and market skepticism over AI funding, underlying chip demand data remains strong, justifying an Attractive (3.5 stars) investment outlook on the sector.",
+      "findings": [
+        {
+          "verdict": "supports",
+          "source": "cnbc",
+          "title": "Another setback for Nvidia \u2014 plus, what to make of Meta's latest move in AI - CNBC",
+          "link": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+          "published": "2026-12-22T19:44:22+00:00",
+          "reason": "Notes that while the MATCH Act pressured semiconductor stocks (dragging the Nasdaq down 1.24%), many affected chip stocks 'now trade at attractive valuations' and urges investors not to 'confuse tighter export controls with weakening global demand,' citing 'plenty of demand elsewhere to soak up the supply' from U.S. hyperscalers\u2014supporting the claim of strong underlying chip demand."
+        }
+      ]
+    }
+  ],
+  "no_coverage_titles": [
+    "Japan's AI Beneficiaries: How Traditional Industrial Leaders Are Adapting",
+    "AMD 2Q26: Solid Earnings Beat, but Not Enough to Clear Elevated Expectations",
+    "ServiceNow 2Q26 Earnings Review: AI Monetisation Is Becoming Real",
+    "Micron 4Q26 Earnings Update: This Cycle Could Be Different; Maintain BUY",
+    "ServiceNow 3Q26: A Step Back, Not a Step Down; Maintain BUY with Lower TP",
+    "PRS Fund Performance Review 2026",
+    "AMD 3Q26: The Bar is Set High; Maintain NEUTRAL",
+    "ServiceNow FY2027: The Time Is NOW",
+    "ETF Choice July 2026: China Southern CSI New Energy ETF (SSE:516160)",
+    "Malaysia Sector Outlook: Healthcare - More Patients, More Pressure, More Opportunities",
+    "Japan's AI Beneficiaries: From OpenAI Exposure to Advanced Chip Packaging",
+    "AMD 1Q26: How Far Can It Go",
+    "BOJ\u2019s Hawkish Hold: Another 2026 Hike Is Still on the Table",
+    "Malaysia Sector Outlook: Plantation - Positive Catalysts Largely Priced In; Neutral View",
+    "Malaysia Sector Outlook: Construction - Year of Execution",
+    "Top & Bottom Bond Funds 2Q26: Bond Markets Rebound, but Rate Risks Remain",
+    "Fund Choice July 2026: Principal China New Energy Innovation Fund",
+    "Malaysia Sector Outlook: Oil & Gas \u2013 No Broad Upside Despite Higher Crude Prices",
+    "ServiceNow: Up 43%, is NOW still a BUY?",
+    "Fund Choice September 2026: Manulife Global Healthcare Fund",
+    "Q&A Series: Manulife Global Healthcare Fund",
+    "Global Financials 4Q26 Outlook: Good Banks, Bad Bargain; Maintain 2.0 Stars",
+    "Q&A Series: United Great Dragon Fund",
+    "Sandisk: A Sandcastle by the Beach; Initiate NEUTRAL",
+    "Intel 3Q26: PCs Break the Guide; Maintain SELL at Lower TP",
+    "Texas Instruments 3Q26: The 300mm payoff is here; Maintain BUY",
+    "Top Performing Fund for October 2026 - Manulife Global Healthcare Fund"
+  ]
+}
